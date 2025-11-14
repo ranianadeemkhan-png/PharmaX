@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaX | Contact </title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+    <header class="nav">
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="contact.html">Contact Us</a> 
+    <a href="about.html">About Us</a>
+  </nav>
+
+  <div class="logo">
+    <img src="pharmaxlogo-removebg-preview 4.png" alt="PharmaX Logo">
+  </div>
+
+  <div class="search-box">
+    <input type="text" placeholder="Search products...">
+    <button>Search</button>
+  </div>
+  <div class="cart" onclick="addToCart()">
+    🛒
+    <span id="cartCount" class="count">0</span>
+  </div>
+</header>
+<marquee 
+ behavior="scroll"
+  direction="left"
+  onmouseover="this.stop()"
+  onmouseout="this.start()"
+>PharmaX  -  Doctor's Prescribe, We Provide! - Cure with Care - Expert's approved medicare website - Shipping across Pakistan - </marquee>
+
+
+<div class="feedback">
+<br><br><br>
+<div class="form-container">
+    <h2>Contact Us</h2>
+    <form>
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Enter your Name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="city">City</label>
+        <input type="text" id="city" placeholder="Enter your city" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="03xx-xxxxxxx" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter password" required>
+      </div>
+
+      <div class="form-group">
+        <label for="address">Other Inquiry</label>
+        <textarea id="address" rows="3" placeholder="Your Inquiries" required></textarea>
+      </div>
+      <div class="btn1">
+        <button type="submit" class="submit-btn">Submit Order</button>
+      </div>
+    </form>
+  </div>
+  <br><br><br>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <p class="copyright">
+      &copy; <span id="year"></span> <strong>PharmaX</strong>. All rights reserved.
+    </p>
+
+    <p class="legal">
+      Unauthorized copying, distribution, or reproduction of content on this site is prohibited.
+      If you believe content on this site infringes your copyright, please
+      <a href="mailto:copyright@pharmax.example?subject=Copyright%20Infringement" class="footer-link">contact us</a>
+      with a detailed notice. We will respond promptly and take appropriate action.
+    </p>
+
+    <nav class="footer-nav" aria-label="Footer links">
+      <a href="/terms.html" class="footer-link">Terms of Service</a>
+      <a href="/privacy.html" class="footer-link">Privacy Policy</a>
+      <a href="/dmca.html" class="footer-link">DMCA Policy</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  function validateform() {
+    let name = document.getElementById("name").value;
+    let city = document.getElementById("city").value;
+    let phone = document.getElementById("phone").value;
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+}
+
+if (name == "" || password == "" || city == "" || phone == "" || email == ""){
+    error.textContent = "Please fill all the fields"; 
+    return false;
+}
+
+if (!email.include ("@")){
+    error.textContent = "Please Insert a Valid Email.";
+    return false;
+}
+
+if (!password.length ("< 6")){
+    error.textContent = "Password must be atleast 6 characters";
+    return false;
+}
+
+if (!phone.length ("< 11")){
+    error.textContent = "Please Enter a valid Phone Number"
+    return false;
+}
+
+error.textContent = "";
+alert ("Form submitted Successfully");
+return true;
+</script>
+</body>
+</html>

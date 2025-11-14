@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaX | Your Cart</title>
+</head>
+<style>
+body{
+    background: url('pexels-pixabay-40568.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: Arial, Helvetica, sans-serif;
+
+  /* Create color overlay */
+  position: relative;
+  margin: 0;
+  height: 100vh;
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(148, 168, 99, 0.719); /* olive green with 60% opacity */
+  z-index: -1;
+}
+button {
+    background-color:rgb(97, 114, 76) ;
+    border: rgb(97, 114, 76);
+    color: white;
+    padding: 12px 15px;
+    margin: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+    box-shadow: none;
+}
+button:hover {
+    background-color:rgb(156, 167, 131) ;
+    box-shadow: none;
+}
+    .cart-container {
+      max-width: 500px;
+      margin: 0 auto;
+      margin-top: 150px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      background-color: white;
+    }
+    h2 { text-align: center; }
+    ul { list-style: none; padding: 0; }
+    li {
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+    }
+</style>
+<body>
+
+    <div class="cart-container">
+    <h2>Your Cart</h2>
+    <ul id="cartList"></ul>
+    <button onclick="clearCart()">Clear Cart</button>
+  </div>
+
+
+
+    <script>
+// // Load items from localStorage
+//     const cartData = JSON.parse(localStorage.getItem("cartItems")) || [];
+//     const cartList = document.getElementById("cartList");
+
+//     if (cartData.length === 0) {
+//       cartList.innerHTML = "<li>Your cart is empty.</li>";
+//     } else {
+//       cartData.forEach(item => {
+//         const li = document.createElement("li");
+//         li.textContent = item;
+//         cartList.appendChild(li);
+//       });
+//     }
+
+//     // Clear cart
+//     function clearCart() {
+//       localStorage.removeItem("cartItems");
+//       cartList.innerHTML = "<li>Your cart is empty.</li>";
+//     }
+
+const cartList = document.getElementById("cartList");
+let cartData = JSON.parse(localStorage.getItem("cartItems")) || [];
+
+function renderCart() {
+  cartList.innerHTML = "";
+  if (cartData.length === 0) {
+    cartList.innerHTML = "<li>Your cart is empty.</li>";
+  } else {
+    cartData.forEach(item => {
+      const li = document.createElement("li");
+      li.innerHTML = `
+        <div style="display:flex; align-items:center; gap:15px;">
+          <img src="${item.image}" alt="${item.name}" style="width:70px; height:70px; border-radius:10px;">
+          <div>
+            <h4 style="margin:0;">${item.name}</h4>
+            <p style="margin:5px 0; font-weight:bold;">${item.price}</p>
+          </div>
+        </div>
+      `;
+      cartList.appendChild(li);
+    });
+  }
+}
+
+function clearCart() {
+  localStorage.removeItem("cartItems");
+  cartData = [];
+  renderCart();
+}
+
+renderCart();
+    </script>
+</body>
+</html>

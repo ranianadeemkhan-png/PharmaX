@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaX | Medicare</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="java.js">
+</head>
+<body>
+    <header class="nav">
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="about.html">About Us</a>
+  </nav>
+
+  <div class="logo">
+    <img src="pharmaxlogo-removebg-preview 4.png" alt="PharmaX Logo">
+  </div>
+
+  <div class="search-box">
+    <input type="text" placeholder="Search products...">
+  </div>
+  <button>Search</button>
+  
+  <a href="cart.html">
+    <div class="cart" onclick="addToCart()" >
+  
+    🛒
+    <span id="cart-count" style="
+  background:red;
+  color:white;
+  border-radius:50%;
+  padding:2px 7px;
+  font-size:12px;
+  position:absolute;
+  top:-5px;
+  right:-5px;
+">0</span>
+  </div>
+  </a>
+</header>
+<marquee 
+ behavior="scroll"
+  direction="left"
+  onmouseover="this.stop()"
+  onmouseout="this.start()"
+>PharmaX  -  Doctor's Prescribe, We Provide! - Cure with Care - Expert's approved medicare website - Shipping across Pakistan - </marquee>
+
+    <div class="box1">
+    <h1>PharmaX</h1>
+    <h2 >Trusted MediCare</h2>
+    </div>
+    <div class="para">
+        <p>
+            Trusted by thousands of people. 
+            Doctors Prescribe, We Provide!
+        </p>
+    </div>
+    <div class="btn-1">
+    <button>Get Started</button>
+    <button>Contact Us</button>
+     </div>
+     <br><br>
+
+     <div class="img">
+        <img src="slider.1.jfif" alt="">
+        <img src="slider.2.jpg" alt="">
+        <img src="slider.3.jfif" alt="">
+     </div>
+<br><br>
+<div class="about">
+    <div class="box1">
+        <h3>About Us</h3>
+    </div>
+        <p>
+At <b>PharmaX</b>, we are dedicated to making healthcare accessible, reliable, and convenient for everyone. As your trusted online medical store, we offer a wide range of genuine medicines, health products, and wellness essentials—all delivered to your doorstep. Our mission is to ensure quality, affordability, and care in every order, empowering you to take charge of your health with confidence. At PharmaX, your well-being is our priority.
+</p>
+<div class="about-cards">
+    <div class="about-card">
+        <img src="Affordable.jfif" alt="">
+        <p>With a focus on customer satisfaction, and Medical Consultatin of our experts, fast delivery, and authentic medicines, PharmaX continues to build trust as your dependable online pharmacy.</p>
+    </div>
+    <div class="about-card">
+        <img src="authetntic.jfif" alt="">
+        <p>Offering a wide range of Medicine. Whether you’re managing a chronic condition or looking for daily wellness products, PharmaX provides convenient and secure access to everything you need—delivered right to your doorstep.</p>
+    </div>
+    <div class="about-card">
+        <img src="fast.png" alt="">
+        <p>We are providing a complete range of high-quality healthcare products to meet your medical needs. From prescription and over-the-counter drugs to first-aid essentials, we ensure that every product meets strict safety and quality standards.</p>
+    </div>
+</div>
+</div>
+
+<br><br>
+    <div class="box1">
+        <h3>Categories</h3>
+    </div>
+
+    <div class="slider">
+
+        <input type="radio" name="r" id="r1" checked>
+  <input type="radio" name="r" id="r2">
+  <input type="radio" name="r" id="r3">
+  <input type="radio" name="r" id="r4">
+  <input type="radio" name="r" id="r5">
+  <input type="radio" name="r" id="r6">
+
+  <div class="slides">
+    <a href="neuro.html" class="slide">
+      <img src="neobg.png" alt="Neuro">
+    
+    </a>
+
+    <a href="narrow.html" class="slide">
+      <img src="narrbg.png" alt="NARROW">
+      
+    </a>
+
+    <a href="cardio.html" class="slide">
+      <img src="carbg.png" alt="CARDIO">
+      
+    </a>
+
+    <a href="pediatrics.html" class="slide">
+      <img src="pedbg.png" alt="Pediatrics">
+    </a>
+
+    <a href="derma.html" class="slide">
+      <img src="dermatologybg.png" alt="DERMA">
+    
+    </a>
+
+    <a href="orthp.html" class="slide">
+      <img src="orthbg.png" alt="ortho">
+    </a>
+  </div>
+
+  <div class="navigation">
+    <label for="r1" class="dot"></label>
+    <label for="r2" class="dot"></label>
+    <label for="r3" class="dot"></label>
+    <label for="r4" class="dot"></label>
+    <label for="r5" class="dot"></label>
+    <label for="r6" class="dot"></label>
+  </div>
+
+</div>
+
+    <div class="stock">
+      <div class="box1">
+    <h3>New Stock</h3>
+    <marquee 
+ behavior="scroll"
+  direction="left"
+  onmouseover="this.stop()"
+  onmouseout="this.start()"> 
+NEW STOCK - NEW STOCK - NEW STOCK - NEW STOCK - NEW STOCK - NEW STOCK - NEW STOCK - NEW STOCK - NEW STOCK - NEW STOCK - NEW STOCK </marquee>
+    
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <img src="paracetomal.jfif" alt="">
+            
+                <h4>Paracetamol</h4>
+                <h4>250PKR</h4>
+            
+                <button id="add-to-cart-btn" onclick="addtocart()">Add to cart</button>
+                <button>Buy Now</button>
+           
+        </div>
+        <br>
+        <div class="card">
+            <img src="amoxicillin.jfif" alt="">
+           
+                <h4>Amoxicillin</h4>
+                <h4>400PKR</h4>
+                <button id="add-to-cart-btn" onclick="addtocart()">Add to cart</button>
+                <button>Buy Now</button>
+           
+        </div>
+        <br>
+        <div class="card">
+           <img src="brufen.jfif" alt="">
+                <h4>Ibuprofen</h4>
+                <h4>100PKR</h4>
+                <button id="add-to-cart-btn" onclick="addtocart()">Add to cart</button>
+                <button>Buy Now</button>
+        </div>
+        <br>
+        <div class="card">
+            <img src="Metformin.jfif" alt="">
+            
+                <h4>Metformin</h4>
+                <h4>200PKR</h4>
+           
+                <button id="add-to-cart-btn" onclick="addtocart()">Add to cart</button>
+                <button>Buy Now</button>
+          
+        </div>
+        <br>
+        <div class="card">
+           <img src="Omeprazole.jfif" alt="">
+            
+                <h4>Omeprazole</h4>
+                <h4>300PKR</h4>
+           
+                <button id="add-to-cart-btn" onclick="addtocart()">Add to cart</button>
+                <button>Buy Now</button>
+           
+        </div>
+        <br>
+        <div class="card">
+          <img src="aspirin.jfif" alt="">
+          
+                <h4>Aspirin</h4>
+                <h4>500PKR</h4>
+            
+                <button id="add-to-cart-btn" onclick="addtocart()">Add to cart</button>
+                <button>Buy Now</button>
+            
+        </div>
+        <br>
+        <div class="card">
+            <img src="cough suyrp.jfif" alt="">
+           
+                <h4>Cough syrups</h4>
+                <h4>200PKR</h4>
+          
+                <button id="add-to-cart-btn" onclick="addtocart()">Add to cart</button>
+                <button>Buy Now</button>
+            
+        </div>
+        <br><div class="card">
+            <img src="supplements.jfif" alt="">
+            
+                <h4>Vitamin supplements</h4>
+                <h4>300PKR</h4>
+          
+                <button id="add-to-cart-btn" onclick="addtocart()">Add to cart</button>
+                <button>Buy Now</button>
+           
+        </div>
+        <br>
+    </div>
+    </div>
+<br><br>
+<div class="feedback">
+    <div class="box1">
+<h3>Feedback Form </h3>
+    </div>
+<div class="form-container">
+    <h2>Order Form</h2>
+    <form onsubmit="validateForm()">
+      <div class="form-group">
+        <label for="name">Suggestions</label>
+        <input type="text" id="name" placeholder="Enter your Suggestions" required>
+      </div>
+
+      <div class="form-group">
+        <label for="city">Rate</label>
+        <input type="text" id="city" placeholder="Rate Us" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="03xx-xxxxxxx" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter password" required>
+      </div>
+
+      <div class="form-group">
+        <label for="address">Other Inquiry</label>
+        <textarea id="address" rows="3" placeholder="Your Inquiries" required></textarea>
+      </div>
+      <div class="btn1">
+        <button type="submit" class="submit-btn">Submit Order</button>
+
+        <p id="error" style="color: red"></p>
+      </div>
+    </form>
+  </div>
+  
+
+  <br><br><br>
+  <footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <p class="copyright">
+      &copy; <span id="year"></span> <strong>PharmaX</strong>. All rights reserved.
+    </p>
+
+    <p class="legal">
+      Unauthorized copying, distribution, or reproduction of content on this site is prohibited.
+      If you believe content on this site infringes your copyright, please
+      <a href="mailto:copyright@pharmax.example?subject=Copyright%20Infringement" class="footer-link">contact us</a>
+      with a detailed notice. We will respond promptly and take appropriate action.
+    </p>
+
+    <nav class="footer-nav" aria-label="Footer links">
+      <a href="/terms.html" class="footer-link">Terms of Service</a>
+      <a href="/privacy.html" class="footer-link">Privacy Policy</a>
+      <a href="/dmca.html" class="footer-link">DMCA Policy</a>
+    </nav>
+  </div>
+</footer>
+<script>
+function validateForm() {
+  let name = document.getElementById("name").value.trim();
+  let city = document.getElementById("city").value.trim();
+  let phone = document.getElementById("phone").value.trim();
+  let email = document.getElementById("email").value.trim();
+  let password = document.getElementById("password").value.trim();
+  let error = document.getElementById("error");
+
+  if (name === "" || city === "" || phone === "" || email === "" || password === "") {
+    error.textContent = "Please fill all the fields";
+    return false;
+  }
+
+  if (!email.includes("@")) {
+    error.textContent = "Please insert a valid email.";
+    return false;
+  }
+
+  if (password.length < 6) {
+    error.textContent = "Password must be at least 6 characters";
+    return false;
+  }
+
+  if (phone.length < 11) {
+    error.textContent = "Please enter a valid phone number";
+    return false;
+  }
+
+  error.textContent = "";
+  alert("Form submitted successfully!");
+  return true;
+}
+
+function addtocart() {
+  const card = event.target.closest(".card");
+  const name = card.querySelector("h3").textContent;
+  const price = card.querySelector("h4").textContent;
+  const image = card.querySelector("img").getAttribute("src");
+
+  let cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+  const exists = cartItems.some(item => item.name === name);
+  const popup = document.getElementById("popup");
+
+  if (!exists) {
+    cartItems.push({ name, price, image });
+    localStorage.setItem("cartItems", JSON.stringify(cartItems));
+
+    // Popup
+    popup.textContent = "Product added to cart successfully!";
+    popup.style.background = "#4CAF50";
+    popup.style.display = "block";
+    setTimeout(() => (popup.style.display = "none"), 1500);
+  } else {
+    popup.textContent = "This product is already in your cart!";
+    popup.style.background = "#f+f9800";
+    popup.style.display = "block";
+    setTimeout(() => {
+      popup.style.display = "none";
+      popup.textContent = "Product added to cart successfully!";
+      popup.style.background = "#4CAF50";
+    }, 1500);
+  }
+
+  updateCartCount();
+}
+
+// Load count on page start
+document.addEventListener("DOMContentLoaded", updateCartCount);
+</script>
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,259 @@
+/* Body Styling*/
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: rgba(128, 128, 128, 0.308);
+    color: black;
+    background: url('pexels-pixabay-40568.jpg') no-repeat center center fixed;
+  background-size: cover;
+
+  /* Create color overlay */
+  position: relative;
+  margin: 0;
+  height: 100vh;
+
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(148, 168, 99, 0.719); /* olive green with 60% opacity */
+  z-index: -1;
+}
+
+.nav {
+  background: rgb(128, 145, 85);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 50px;
+  box-shadow: 0 4px 10px rgba(170, 206, 80, 0.25);
+}
+
+/* Left side links */
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #e0e6c7;
+  border: 1px solid white ;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* Center logo */
+.logo {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.logo img {
+  height: 50px; /* adjust as needed */
+  width: 130px;
+  box-shadow: none;
+  justify-content: center;}
+
+  .cart-icon:hover {
+    transform: scale(1.1);
+  }
+  .cart {
+      position: relative;
+      display: inline-block;
+      font-size: 30px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .count {
+      position: absolute;
+      top: -10px;
+      right: -10px;
+      background: red;
+      color: white;
+      font-size: 14px;
+      border-radius: 50%;
+      padding: 3px 6px;
+    }
+marquee{
+  background-color: rgba(255, 255, 255, 0.795);
+  color: #3a4a1d;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+marquee-container:hover.marquee-content {
+    animation-play-state: paused;
+}
+
+/* Right side search box */
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-box input {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #668654;
+  outline: none;
+  background-color: #f6f7f6;
+  transition: 0.3s ease;
+}
+.search-box :hover{
+  transition: ease-in-out;
+  transform: translate(-6px);
+  box-shadow: #e0e6c7 0 0 5px 5px ;
+}
+button {
+    background-color:rgb(97, 114, 76) ;
+    border: rgb(97, 114, 76);
+    color: white;
+    padding: 12px 15px;
+    margin: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+    box-shadow: none;
+}
+button:hover {
+    background-color:rgb(156, 167, 131) ;
+    box-shadow: none;
+}
+/* Page Heading */
+h1 {
+    text-align: center;
+    padding: 25px 0;
+    color: white ;
+    background-color:darkolivegreen;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+/* Container for Flex Cards */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+}
+
+/* Product Card Styling */
+.card {
+    background-color: rgb(242, 248, 242);
+    border: 4px solid darkolivegreen;
+    border-radius: 15px;
+    width: 260px;
+    box-shadow: 0 4px 8px grey;
+    text-align: center;
+    padding: 15px;
+    transition: all 0.5s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 16px grey;
+    border-color: whitesmoke;
+    background-color: rgb(180, 199, 146);
+}
+
+/* Product Image */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+
+/* Product Title */
+.card h3 {
+    font-size: 18px;
+    color: rgb(27, 54, 27);
+    margin-bottom: 10px;
+}
+
+/* Price */
+.card h4 {
+    color: rgba(27, 54, 27, 0.589);
+    margin-bottom: 10px;
+}
+
+/* Buttons */
+.card button {
+    background-color:rgb(97, 114, 76) ;
+    border: rgb(97, 114, 76);
+    color: white;
+    padding: 8px 14px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.card button:hover {
+    background-color:rgb(156, 167, 131) ;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        gap: 15px;
+    }
+
+    .card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        width: 90%;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px 24px;
+}
+
+/* Visible text */
+.site-footer p {
+  margin: 6px 0;
+  line-height: 1.45;
+  color: rgba(255,255,255,0.9);
+  font-size: 15px;
+}
+
+/* Links */
+.footer-link {
+  color: rgba(255,255,255,0.9);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  margin: 0 8px;
+  font-size: 13px;
+  font-family: Arial, Helvetica, sans-serif;
+}
